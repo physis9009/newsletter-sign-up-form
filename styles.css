@@ -22,7 +22,7 @@ body {
     min-height: 100vh;
     margin: 0;
     padding: 0;
-    
+    box-sizing: border-box;
     font-family: 'Roboto', sans-serif;
 }
 
@@ -49,9 +49,55 @@ main > picture > img {
 
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign-up-form > ul {
+    list-style: none;
+}
+
+.sign-up-form > ul > li {
+    padding-inline-start: 1rem;
+}
+
+/* li前marker的样式 */
+.sign-up-form > ul > li::marker {
+    content: url("./assets/images/icon-list.svg");
 }
 
 .sign-up-form form {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.sign-up-form > form > button {
+    background-color: var(--blue-800);
+    color: var(--white);
+    box-sizing: border-box;
+    padding: 1rem 4rem;
+    border-radius: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    body {
+        background-color: var(--blue-700);
+        padding: 10rem 20rem;
+    }
+
+    main {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 4rem;
+        background-color: var(--white);
+        box-sizing: border-box;
+        padding: 2rem;
+        border-radius: 2rem;
+    }
+
+    .sign-up-form h1 {
+        font-size: 3rem;
+    }
 }
