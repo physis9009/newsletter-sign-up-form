@@ -46,22 +46,40 @@ main > picture > img {
 
 .sign-up-form {
     width: 100%;
+    box-sizing: border-box;
+    padding-inline-start: 2rem;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
+}
+
+.sign-up-form > h1 {
+    margin-block-end: 0;
+    color: var(--blue-800);
+}
+
+.sign-up-form > p {
+    font-size: 0.9rem;
+    color: var(--blue-800);
+    font-weight: 400;
 }
 
 .sign-up-form > ul {
     list-style: none;
+    padding-inline-start: 1rem;
+    margin-block-end: 3rem;
+    font-size: 0.9rem;
+    color: var(--blue-800);
+    font-weight: 400;
 }
 
 .sign-up-form > ul > li {
     padding-inline-start: 1rem;
 }
 
-/* li前marker的样式 */
+/* 定制li前marker的样式 */
 .sign-up-form > ul > li::marker {
     content: url("./assets/images/icon-list.svg");
 }
@@ -71,14 +89,32 @@ main > picture > img {
     flex-direction: column;
     justify-content: center;
     gap: 1rem;
+    width: 100%;
+}
+
+.sign-up-form > form > label {
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.sign-up-form > form > input {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
 }
 
 .sign-up-form > form > button {
     background-color: var(--blue-800);
     color: var(--white);
     box-sizing: border-box;
-    padding: 1rem 4rem;
+    padding: 1rem;
     border-radius: 0.5rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.sign-up-form > form > button:hover {
+    background-color: var(--red);
 }
 
 @media (min-width: 768px) {
