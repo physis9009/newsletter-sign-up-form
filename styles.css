@@ -29,7 +29,7 @@ body {
 main {
     width: 100%;
     margin: 0;
-    padding: 0 0 4rem;
+    padding: 0 0 3rem;
 
     display: flex;
     flex-direction: column;
@@ -47,7 +47,7 @@ main > picture > img {
 .sign-up-form {
     width: 100%;
     box-sizing: border-box;
-    padding-inline-start: 2rem;
+    padding: 0 1.5rem 0;
 
     display: flex;
     flex-direction: column;
@@ -58,21 +58,26 @@ main > picture > img {
 .sign-up-form > h1 {
     margin-block-end: 0;
     color: var(--blue-800);
+    font-size: 2.75rem;
 }
 
 .sign-up-form > p {
-    font-size: 0.9rem;
+    font-size: 1.125rem;
     color: var(--blue-800);
     font-weight: 400;
 }
 
 .sign-up-form > ul {
     list-style: none;
-    padding-inline-start: 1rem;
+    padding-inline-start: 1.125rem;
     margin-block-end: 3rem;
-    font-size: 0.9rem;
+    font-size: 1.125rem;
     color: var(--blue-800);
     font-weight: 400;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
 
 .sign-up-form > ul > li {
@@ -98,7 +103,7 @@ main > picture > img {
 }
 
 .sign-up-form > form > input {
-    padding: 1rem;
+    padding: 1.25rem;
     border-radius: 0.5rem;
     font-size: 0.9rem;
 }
@@ -107,10 +112,11 @@ main > picture > img {
     background-color: var(--blue-800);
     color: var(--white);
     box-sizing: border-box;
-    padding: 1rem;
+    padding: 1.25rem 0 1.25rem;
+    margin-block-start: 0.625rem;
     border-radius: 0.5rem;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 1rem;
 }
 
 .sign-up-form > form > button:hover {
@@ -126,14 +132,37 @@ main > picture > img {
     main {
         display: flex;
         flex-direction: row-reverse;
-        gap: 4rem;
+        gap: 2rem;
         background-color: var(--white);
         box-sizing: border-box;
-        padding: 2rem;
+        padding: 1.5rem;
         border-radius: 2rem;
     }
 
     .sign-up-form h1 {
-        font-size: 3rem;
+        margin-block-start: 0;
+        font-size: 3.125rem;
+    }
+
+    .sign-up-form p {
+        font-size: 0.9rem;
+    }
+
+    .sign-up-form ul {
+        font-size: 0.9rem;
+        margin-block-end: 2.125rem;
+    }
+
+    .sign-up-form > form > input {
+        padding: 1rem;
+    }
+
+    .sign-up-form > form > label {
+        font-size: 0.725rem;
+    }
+
+    .sign-up-form > form > button {
+        font-size: 0.9rem;
+        padding: 1rem 0 1rem;
     }
 }
