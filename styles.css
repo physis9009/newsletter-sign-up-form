@@ -123,6 +123,28 @@ main > picture > img {
     background-color: var(--red);
 }
 
+.success-message {
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.success-message > h1, .success-message > p {
+    color: var(--blue-800);
+}
+
+.success-message > button {
+    background-color: var(--blue-800);
+    color: var(--white);
+}
+
+.success-message > button:hover {
+    background-color: var(--red);
+}
+
 @media (min-width: 768px) {
     body {
         background-color: var(--blue-700);
@@ -164,5 +186,28 @@ main > picture > img {
     .sign-up-form > form > button {
         font-size: 0.9rem;
         padding: 1rem 0 1rem;
+    }
+
+    .success-message {
+        border-radius: 2rem;
+        padding: 4rem;
+        margin: 10rem;
+    }
+
+    .success-message > h1 {
+        font-size: 3.25rem;
+        font-weight: 700;
+    }
+
+    .success-message > p {
+        margin-block-start: -1rem;
+        margin-block-end: 2.5rem;
+    }
+
+    .success-message > button {
+        font-size: 1rem;
+        padding: 1rem;
+        border-radius: 0.5rem;
+        width: 100%;
     }
 }
