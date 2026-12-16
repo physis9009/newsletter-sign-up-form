@@ -21,7 +21,7 @@
 body {
     min-height: 100vh;
     margin: 0;
-    padding: 0;
+    padding: 4rem 2rem 4rem;
     box-sizing: border-box;
     font-family: 'Roboto', sans-serif;
 }
@@ -33,6 +33,10 @@ main {
 
     display: flex;
     flex-direction: column;
+}
+
+main[hidden] {
+    display: none;
 }
 
 main picture {
@@ -127,9 +131,23 @@ main > picture > img {
     background-color: var(--white);
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: flex-start;
     box-sizing: border-box;
+}
+
+.success-message > img {
+    margin-block-start: 6rem;
+}
+
+.success-message > h1 {
+    font-size: 2.75rem;
+}
+
+.success-message > p {
+    line-height: 1.5;
+    margin-block-start: -0.7rem;
+    margin-block-end: 17rem;
 }
 
 .success-message > h1, .success-message > p {
@@ -139,6 +157,10 @@ main > picture > img {
 .success-message > button {
     background-color: var(--blue-800);
     color: var(--white);
+    border-radius: 0.5rem;
+    width: 100%;
+    padding: 1.25rem;
+    font-size: 1rem;
 }
 
 .success-message > button:hover {
@@ -191,7 +213,16 @@ main > picture > img {
     .success-message {
         border-radius: 2rem;
         padding: 4rem;
-        margin: 10rem;
+        margin: 8rem 10rem 8rem;
+        justify-content: center;
+    }
+
+    .success-message[hidden] {
+        display: none;
+    }
+
+    .success-message > img {
+        margin-block-start: 0;
     }
 
     .success-message > h1 {
@@ -207,7 +238,5 @@ main > picture > img {
     .success-message > button {
         font-size: 1rem;
         padding: 1rem;
-        border-radius: 0.5rem;
-        width: 100%;
     }
 }
