@@ -12,6 +12,7 @@
 
 :root {
     --red: hsl(4, 100%, 67%);
+    --red-light: hsl(4, 100%, 95%);
     --blue-800: hsl(234, 29%, 20%);
     --blue-700: hsl(235, 18%, 26%);
     --grey: hsl(0, 0%,58%);
@@ -101,15 +102,29 @@ main > picture > img {
     width: 100%;
 }
 
-.sign-up-form > form > label {
+.sign-up-form > form > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
     font-weight: 700;
     font-size: 0.8rem;
+}
+
+.sign-up-form > form span {
+    color: var(--red);
 }
 
 .sign-up-form > form > input {
     padding: 1.25rem;
     border-radius: 0.5rem;
     font-size: 0.9rem;
+    border: 2px solid lightgray;
+    outline: none;
+    color: var(--blue-800);
+}
+
+.sign-up-form > form > input:focus {
+    border-color: var(--grey);
 }
 
 .sign-up-form > form > button {
@@ -201,13 +216,17 @@ main > picture > img {
         padding: 1rem;
     }
 
-    .sign-up-form > form > label {
+    .sign-up-form > form > div {
         font-size: 0.725rem;
     }
 
     .sign-up-form > form > button {
         font-size: 0.9rem;
         padding: 1rem 0 1rem;
+    }
+
+    .sign-up-form > form > button:hover {
+        cursor: pointer;
     }
 
     .success-message {
