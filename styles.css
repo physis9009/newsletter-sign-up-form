@@ -22,7 +22,7 @@
 body {
     min-height: 100vh;
     margin: 0;
-    padding: 4rem 2rem 4rem;
+    padding: 0;
     box-sizing: border-box;
     font-family: 'Roboto', sans-serif;
 }
@@ -149,6 +149,11 @@ main > picture > img {
     justify-content: flex-end;
     align-items: flex-start;
     box-sizing: border-box;
+    margin: 4rem 2rem 4rem;
+}
+
+.success-message[hidden] {
+    display: none;
 }
 
 .success-message > img {
